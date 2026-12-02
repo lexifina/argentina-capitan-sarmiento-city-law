@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/capitan-sarmiento/acts",
+ "path": "argentina/buenos-aires/capitan-sarmiento/acts",
+ "acts": 172,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Capitán Sarmiento (SIBOM)",
+ "name": "Capitán Sarmiento",
+ "code": "AR-B-CAPITAN-SARMIENTO",
+ "language": "es",
+ "coverage": "172 acts, 172 dated versions from 2017-10-12 to 2026-08-01; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-10-12",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Boletín Oficial Municipal de Capitán Sarmiento (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
